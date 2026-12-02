@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+cache/
+features/
+runs/
+results/
+figures/
+data/*.csv
+*.npy
+*.pt
